@@ -121,3 +121,5 @@ La programación asistida por IA ya forma parte del trabajo real de muchos desar
 Pero su valor depende del criterio con el que se utilice. No reemplaza comprensión, diseño ni responsabilidad técnica. Las mejores decisiones siguen dependiendo del desarrollador: entender el problema, elegir la solución adecuada, revisar el código y mantener la coherencia del sistema.
 
 Ahí está el enfoque más útil: dejar que la IA acelere lo que puede acelerar, sin entregarle el control de lo que sigue exigiendo experiencia y criterio.
+
+Para trasladar estas ideas al día a día de un proyecto, consulta [cómo desarrollar aplicaciones con inteligencia artificial sin perder el control del código](/desarrollar-aplicaciones-con-ia-sin-perder-control), con ejemplos de prompts para auditar, implementar, probar y revisar cambios.

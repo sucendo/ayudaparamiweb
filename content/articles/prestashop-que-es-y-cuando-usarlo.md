@@ -121,3 +121,5 @@ Puedes complementar esta parte con [SEO para tiendas online](/seo-para-tiendas-o
 PrestaShop es una herramienta potente cuando catálogo, servidor y mantenimiento se gestionan como un sistema completo. La instalación es solo el comienzo del proyecto.
 
 **Para seguir profundizando:** si ya trabajas con esta plataforma, revisa cómo diagnosticar el [error country_module_list.xml en PrestaShop](/error-country-module-list-xml-prestashop), cómo actuar cuando [PrestaShop va lento](/prestashop-va-lento-como-optimizarlo) y algunos [problemas del canon digital en tiendas online](/problemas-canon-digital-ecommerce).
+
+Para planificar la conservación de estadísticas de una instalación antigua, consulta [Cómo limpiar y optimizar la base de datos de PrestaShop](/limpiar-optimizar-base-datos-prestashop), con un caso de mantenimiento multitienda y un procedimiento de limpieza por lotes.

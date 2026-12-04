@@ -333,4 +333,6 @@ Solo entonces decide qué modificar.
 
 **Recuperar tráfico no consiste en hacer más cambios, sino en hacer los cambios que responden a un problema real y comprobar sus resultados.**
 
+En tiendas online, la estacionalidad merece una planificación propia. Consulta [cómo preparar el Black Friday y conservar su posicionamiento](/black-friday-seo-campanas-estacionales) para mantener páginas recurrentes y comparar campañas equivalentes.
+
 *Nota editorial: contenido correspondiente al calendario del 4 de noviembre de 2026, publicado el 4 de diciembre de 2026. Los datos de los ejemplos y gráficas son simulados.*

@@ -129,3 +129,5 @@ Esta comparación permite saber qué acción produjo una mejora real y evita acu
 Puedes complementar el diagnóstico con [PrestaShop: qué es y cuándo usarlo](/prestashop-que-es-y-cuando-usarlo) y, si el problema afecta a toda la web, con [cómo mejorar la velocidad de tu web](/como-mejorar-la-velocidad-de-tu-web).
 
 Una tienda rápida no depende de un único interruptor. El mejor resultado suele aparecer al corregir primero el cuello de botella principal y después simplificar el resto del sistema.
+
+Si el diagnóstico apunta al crecimiento de las estadísticas, consulta el tutorial [Cómo limpiar y optimizar la base de datos de PrestaShop](/limpiar-optimizar-base-datos-prestashop), con ejemplos SQL, dependencias, retención y validación de resultados.

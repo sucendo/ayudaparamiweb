@@ -31,7 +31,8 @@ Abre [Google Search Console](https://search.google.com/search-console/) y selecc
 
 Después abre GA4. En Adquisición de tráfico, utiliza el grupo de canales predeterminado de la sesión Organic Search. Para compararlo con Search Console, restringe el análisis a las sesiones cuya fuente y medio sean google / organic y utiliza páginas de destino equivalentes.
 
-Estas herramientas observan momentos distintos: Search Console mide la interacción con los resultados de Google y GA4 registra actividad en la web. No esperes que los clics y las sesiones coincidan exactamente.
+> [!NOTE]
+> Estas herramientas observan momentos distintos: Search Console mide la interacción con los resultados de Google y GA4 registra actividad en la web. No esperes que los clics y las sesiones coincidan exactamente.
 
 <table>
 <thead><tr><th scope="col">Lo que observas</th><th scope="col">Primera comprobación</th></tr></thead>
@@ -51,7 +52,8 @@ Los últimos días pueden tener información incompleta. Consulta también las [
 
 Una tienda de material escolar no puede evaluar septiembre y octubre como si los dos meses tuviesen la misma demanda.
 
-Para comenzar, compara 28 días completos con los 28 anteriores. Es una ventana que permite mantener los mismos días de la semana. Después observa el mismo periodo del año anterior, si existe información, y una vista de hasta 16 meses en Search Console.
+> [!TIP]
+> Para comenzar, compara 28 días completos con los 28 anteriores. Es una ventana que permite mantener los mismos días de la semana. Después observa el mismo periodo del año anterior, si existe información, y una vista de hasta 16 meses en Search Console.
 
 Si la caída parece brusca, reduce el intervalo para identificar la fecha de inicio. Si parece gradual, revisa la evolución semanal y mensual.
 
@@ -68,7 +70,7 @@ Las fechas son pistas, no pruebas. Que una caída coincida con un cambio no demu
 
 ![Cuatro patrones ficticios de evolución: caída brusca, descenso gradual, estacionalidad y pérdida de CTR](/img/articulo/mi-web-pierde-trafico-organico-patrones.svg)
 
-*Gráficas ilustrativas elaboradas con datos ficticios. La forma de una curva orienta la investigación, pero no identifica por sí sola la causa.*
+*Figura 1. Gráficas ilustrativas elaboradas con datos ficticios. La forma de una curva orienta la investigación, pero no identifica por sí sola la causa.*
 
 ## 3. Aprende a leer las cuatro métricas de Search Console
 
@@ -157,7 +159,8 @@ Comprueba también:
 
 Una directiva noindex debe poder ser leída por el buscador para que tenga efecto; bloquear simultáneamente el rastreo puede impedir que se detecte. Y un sitemap facilita el descubrimiento, pero no garantiza la indexación.
 
-Evita solicitar indexación masiva antes de arreglar la causa. Si una plantilla introduce un error en cientos de URLs, primero corrige la plantilla y verifica varias páginas.
+> [!WARNING]
+> Evita solicitar indexación masiva antes de arreglar la causa. Si una plantilla introduce un error en cientos de URLs, primero corrige la plantilla y verifica varias páginas.
 
 ## 7. Investiga la demanda y la estacionalidad
 
@@ -205,6 +208,8 @@ El siguiente esquema resume el diagnóstico. Utilízalo como una primera orienta
 
 ![Árbol de decisión: comprobar medición, indexación, impresiones, posición y CTR antes de decidir una acción](/img/articulo/mi-web-pierde-trafico-organico-diagnostico.svg)
 
+*Figura 2. Árbol de decisiones para investigar una pérdida de tráfico orgánico.*
+
 Si la medición falla, corrígela antes de estimar el impacto. Si hay errores técnicos verificables, resuélvelos antes de cambiar los contenidos. Si no hay errores técnicos, compara las métricas por página y consulta para distinguir demanda, posiciones y CTR.
 
 Es posible que una misma web tenga varios problemas a la vez. No necesitas elegir una única causa para todo el dominio.
@@ -234,7 +239,7 @@ Antes de compartir datos, elimina información confidencial, identificadores y c
 
 ### Prompt 1. Detectar qué páginas explican la caída
 
-```text
+```prompt
 Analiza estas exportaciones de Search Console correspondientes a dos periodos comparables.
 
 Comprueba primero las fechas, filtros, columnas y posibles duplicados.
@@ -250,7 +255,7 @@ No inventes datos que no estén en los archivos.
 
 ### Prompt 2. Diferenciar demanda, posición y CTR
 
-```text
+```prompt
 Compara las métricas de las consultas y páginas afectadas.
 Busca patrones de caída de impresiones con CTR estable,
 de CTR a la baja con impresiones estables y de pérdida de posiciones.
@@ -266,7 +271,7 @@ sin evidencia adicional. Explica las limitaciones de la exportación.
 
 ### Prompt 3. Convertir el análisis en un plan de recuperación
 
-```text
+```prompt
 A partir de los datos y las comprobaciones realizadas, prepara
 un plan priorizado de recuperación de tráfico orgánico.
 

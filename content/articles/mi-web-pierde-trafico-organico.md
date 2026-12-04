@@ -85,11 +85,11 @@ La posición media, en cambio, resume posiciones observadas en distintas búsque
 Veamos tres escenarios ficticios, tomando como referencia un periodo inicial con 100.000 impresiones, 4.000 clics, CTR del 4 % y posición media de 8.
 
 <table>
-<thead><tr><th scope="col">Escenario posterior</th><th scope="col">Impresiones</th><th scope="col">Clics</th><th scope="col">CTR</th><th scope="col">Posición</th></tr></thead>
+<thead><tr><th scope="col">Escenario posterior</th><th scope="col" class="align-right">Impresiones</th><th scope="col" class="align-right">Clics</th><th scope="col" class="align-right">CTR</th><th scope="col" class="align-right">Posición</th></tr></thead>
 <tbody>
-<tr><td>A</td><td>60.000</td><td>2.400</td><td>4 %</td><td>8,1</td></tr>
-<tr><td>B</td><td>100.000</td><td>2.400</td><td>2,4 %</td><td>8,0</td></tr>
-<tr><td>C</td><td>70.000</td><td>2.100</td><td>3 %</td><td>14,0</td></tr>
+<tr><td>A</td><td class="align-right">60.000</td><td class="align-right">2.400</td><td class="align-right">4 %</td><td class="align-right">8,1</td></tr>
+<tr><td>B</td><td class="align-right">100.000</td><td class="align-right">2.400</td><td class="align-right">2,4 %</td><td class="align-right">8,0</td></tr>
+<tr><td>C</td><td class="align-right">70.000</td><td class="align-right">2.100</td><td class="align-right">3 %</td><td class="align-right">14,0</td></tr>
 </tbody>
 </table>
 
@@ -108,13 +108,13 @@ En el informe de rendimiento activa una comparación de fechas y abre la pestañ
 No ordenes únicamente por variación porcentual. Una página que pasa de 10 a 0 clics pierde el 100 %, pero puede ser menos importante que otra que pasa de 1.000 a 500.
 
 <table>
-<thead><tr><th scope="col">Página</th><th scope="col">Antes</th><th scope="col">Ahora</th><th scope="col">Diferencia</th><th scope="col">Variación</th></tr></thead>
+<thead><tr><th scope="col">Página</th><th scope="col" class="align-right">Antes</th><th scope="col" class="align-right">Ahora</th><th scope="col" class="align-right">Diferencia</th><th scope="col" class="align-right">Variación</th></tr></thead>
 <tbody>
-<tr><td>/guia-principal</td><td>1.200</td><td>700</td><td>-500</td><td>-41,7 %</td></tr>
-<tr><td>/tutorial-antiguo</td><td>500</td><td>350</td><td>-150</td><td>-30 %</td></tr>
-<tr><td>/consulta-concreta</td><td>20</td><td>0</td><td>-20</td><td>-100 %</td></tr>
-<tr><td>/herramienta</td><td>280</td><td>350</td><td>+70</td><td>+25 %</td></tr>
-<tr><td>Total de la muestra</td><td>2.000</td><td>1.400</td><td>-600</td><td>-30 %</td></tr>
+<tr><td>/guia-principal</td><td class="align-right">1.200</td><td class="align-right">700</td><td class="align-right">-500</td><td class="align-right">-41,7 %</td></tr>
+<tr><td>/tutorial-antiguo</td><td class="align-right">500</td><td class="align-right">350</td><td class="align-right">-150</td><td class="align-right">-30 %</td></tr>
+<tr><td>/consulta-concreta</td><td class="align-right">20</td><td class="align-right">0</td><td class="align-right">-20</td><td class="align-right">-100 %</td></tr>
+<tr><td>/herramienta</td><td class="align-right">280</td><td class="align-right">350</td><td class="align-right">+70</td><td class="align-right">+25 %</td></tr>
+<tr><td>Total de la muestra</td><td class="align-right">2.000</td><td class="align-right">1.400</td><td class="align-right">-600</td><td class="align-right">-30 %</td></tr>
 </tbody>
 </table>
 

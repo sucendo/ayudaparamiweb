@@ -168,7 +168,8 @@ Una migración debería probarse con una copia representativa de datos antiguos.
 
 En muchos casos es razonable ofrecer una exportación o conservar una copia antes de transformar los datos.
 
-Y hay una distinción importante: recuperar el código anterior mediante Git no recupera automáticamente los datos que la nueva versión haya modificado. El plan de recuperación debe tener en cuenta ambas cosas.
+> [!WARNING]
+> Recuperar el código anterior mediante Git no recupera automáticamente los datos que la nueva versión haya modificado. El plan de recuperación debe tener en cuenta ambas cosas.
 
 ## La seguridad no puede quedar en manos del autocompletado
 
@@ -224,7 +225,7 @@ Los siguientes ejemplos están pensados para un asistente con acceso al reposito
 
 Cuando retomamos un repositorio o heredamos una aplicación, necesitamos entender la situación antes de empezar a cambiar archivos.
 
-```text
+```prompt
 Analiza el repositorio de mi aplicación. No modifiques archivos todavía.
 Identifica su arquitectura, tecnologías, puntos de entrada, dependencias, almacenamiento y comandos de pruebas y compilación.
 Localiza código duplicado, errores reproducibles y posibles riesgos de seguridad o rendimiento. Distingue los problemas confirmados de las hipótesis.
@@ -236,7 +237,7 @@ Indica qué no has podido comprobar y espera mi aprobación antes de modificar e
 
 Por ejemplo, para añadir la exportación de tareas de una aplicación que ya utiliza datos reales.
 
-```text
+```prompt
 Trabaja desde la última versión estable y crea una rama para esta funcionalidad.
 Añade una opción para exportar las tareas a JSON, incluidos sus identificadores y estados.
 No cambies el formato de almacenamiento, el diseño general, las dependencias ni el comportamiento de edición y eliminación.
@@ -248,7 +249,7 @@ Añade pruebas, ejecuta las existentes y revisa el diff. Resume los archivos mod
 
 Es especialmente útil cuando un problema ha aparecido después de una actualización.
 
-```text
+```prompt
 En la versión actual, al aplicar un filtro por estado y recargar la página, desaparecen algunas tareas guardadas.
 Reproduce el problema con datos de prueba. Compara el comportamiento con la última versión estable, si está disponible.
 Identifica la causa raíz y escribe una prueba de regresión que falle antes de la corrección.
@@ -260,7 +261,7 @@ Ejecuta la prueba nueva y las pruebas existentes. No ocultes el error ni elimine
 
 Un encargo de optimización debería indicar qué comportamiento hay que medir y conservar.
 
-```text
+```prompt
 La lista de tareas pierde fluidez cuando contiene miles de elementos.
 Antes de cambiar código, reproduce el problema con 100, 1000 y 10000 tareas ficticias. Mide los tiempos de carga y filtrado y, si el entorno lo permite, el uso de memoria.
 Identifica los cuellos de botella y propone una mejora acotada. Mantén el resultado de los filtros, el orden y la accesibilidad de la interfaz.
@@ -272,7 +273,7 @@ Si no puedes medir algo, indícalo expresamente; no inventes resultados.
 
 Pide una revisión crítica, no una confirmación de que el código parece correcto.
 
-```text
+```prompt
 Revisa las diferencias de esta rama respecto a main sin modificar archivos.
 Comprueba si se cumple el objetivo de la tarea, si hay cambios fuera de alcance y si existen regresiones, fallos de seguridad, problemas de rendimiento o pérdida de compatibilidad.
 Revisa especialmente el almacenamiento, los permisos, las dependencias y las pruebas.
@@ -284,7 +285,7 @@ Indica qué comprobaciones has ejecutado y cuáles faltan. No apruebes la fusió
 
 Este prompt separa el hecho de que el código compile de que una versión sea apta para producción.
 
-```text
+```prompt
 Prepara la publicación de la rama aprobada. Identifica el commit exacto y verifica que la rama principal no tenga cambios inesperados.
 Ejecuta las pruebas, las validaciones y la compilación previstas por el proyecto. Comprueba la compatibilidad con datos guardados de versiones anteriores utilizando copias de prueba.
 Prepara un resumen de cambios, la identificación de versión y un procedimiento de recuperación del código y de los datos.
@@ -296,7 +297,7 @@ Tras un despliegue autorizado, comprueba la URL pública, la versión y los reco
 
 No es necesario confiar en que un asistente recuerde toda la conversación anterior.
 
-```text
+```prompt
 Lee el README, las instrucciones del repositorio, el registro de versiones y las pruebas.
 Identifica la rama actual, la última versión estable y los cambios pendientes. Contrasta esta información con el historial de Git.
 Resume el estado del proyecto, las decisiones que deben respetarse, los errores conocidos y las próximas tareas.
@@ -308,7 +309,7 @@ Propón el siguiente cambio pequeño con criterios de aceptación. No modifiques
 
 No hace falta escribir un prompt enorme cada vez. Esta estructura sirve como punto de partida y ayuda a mantener una conversación técnica centrada en resultados.
 
-```text
+```prompt
 Contexto: [proyecto, rama, versión y problema observado]
 Objetivo: [resultado concreto que quiero conseguir]
 Alcance: [módulos o funcionalidades que se pueden modificar]
@@ -319,7 +320,8 @@ Entrega: [diff, resultados, riesgos y pasos pendientes]
 Permisos: [si puede editar, fusionar o desplegar]
 ```
 
-No pegues secretos ni datos reales de clientes en los ejemplos. Adapta los permisos al riesgo de la operación. El prompt ayuda a delimitar la tarea, pero el resultado debe contrastarse con el repositorio, las pruebas y el entorno de ejecución.
+> [!NOTE]
+> No pegues secretos ni datos reales de clientes en los ejemplos. Adapta los permisos al riesgo de la operación. El prompt ayuda a delimitar la tarea, pero el resultado debe contrastarse con el repositorio, las pruebas y el entorno de ejecución.
 
 ## La IA puede acelerar el desarrollo sin sustituir el criterio
 

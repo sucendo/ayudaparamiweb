@@ -373,3 +373,5 @@ Antes de crear una nueva URL, merece la pena hacerse una pregunta sencilla:
 **¿esta página va a resolver una necesidad nueva o solo va a repartir entre dos URLs una respuesta que ya tenemos?**
 
 Esa pregunta puede evitar años de contenido redundante.
+
+Si la sospecha de canibalización surge tras perder visitas, conviene [diagnosticar primero la caída de tráfico orgánico](/mi-web-pierde-trafico-organico) y comprobar si los clics se han trasladado a otra URL o si el conjunto del tema ha perdido visibilidad.

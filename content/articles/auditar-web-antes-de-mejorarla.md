@@ -207,3 +207,5 @@ Con esa información ya puedes dejar de trabajar por intuición.
 En una próxima entrega veremos el paso que suele resultar más difícil: **cómo convertir esta lista de problemas en un orden de trabajo realista**, para no dedicar una semana a detalles pequeños mientras los problemas de mayor impacto siguen esperando.
 
 **Siguiente tutorial de la serie:** [Cómo priorizar los problemas de una web después de una auditoría](/priorizar-problemas-web-despues-auditoria).
+
+Si la auditoría empieza porque han disminuido las visitas de Google, sigue también el tutorial [Mi web pierde tráfico orgánico: cómo identificar las causas](/mi-web-pierde-trafico-organico), que permite acotar los problemas mediante Search Console, GA4 y datos de demanda.

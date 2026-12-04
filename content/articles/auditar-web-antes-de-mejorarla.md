@@ -209,3 +209,5 @@ En una próxima entrega veremos el paso que suele resultar más difícil: **cóm
 **Siguiente tutorial de la serie:** [Cómo priorizar los problemas de una web después de una auditoría](/priorizar-problemas-web-despues-auditoria).
 
 Si la auditoría empieza porque han disminuido las visitas de Google, sigue también el tutorial [Mi web pierde tráfico orgánico: cómo identificar las causas](/mi-web-pierde-trafico-organico), que permite acotar los problemas mediante Search Console, GA4 y datos de demanda.
+
+Si estás auditando una tienda PrestaShop, puedes ampliar la parte de servidor y almacenamiento con [el tutorial de limpieza y optimización de su base de datos](/limpiar-optimizar-base-datos-prestashop).

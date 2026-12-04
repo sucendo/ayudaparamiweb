@@ -118,3 +118,5 @@ Revisa un grupo completo: página principal, artículos secundarios y servicios 
 La guía [clusters de contenido y SEO](/clusters-de-contenido-y-seo) puede ayudarte a ordenar estas relaciones y [guías y tutoriales: cómo organizar tu contenido](/guias-y-tutoriales-como-organizar-tu-contenido) aporta criterios editoriales complementarios.
 
 El enlazado interno funciona mejor cuando refleja cómo está organizado el conocimiento de la web. Si las relaciones tienen sentido para una persona, también serán más fáciles de interpretar y mantener.
+
+Un caso especialmente útil de arquitectura temporal es el [SEO de Black Friday y campañas estacionales](/black-friday-seo-campanas-estacionales): cómo activar enlaces promocionales sin perder la continuidad de las páginas recurrentes.

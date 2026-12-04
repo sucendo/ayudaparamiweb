@@ -282,3 +282,5 @@ Lo importante es abandonar la idea de que "hemos hecho cambios" equivale a "hemo
 Una mejora empieza con una hipótesis y termina cuando tienes suficiente evidencia para decidir si merece quedarse.
 
 **Serie completa:** [Cómo auditar una web antes de empezar a mejorarla](/auditar-web-antes-de-mejorarla) → [Cómo priorizar los problemas después de la auditoría](/priorizar-problemas-web-despues-auditoria) → **Cómo medir si las mejoras han funcionado**.
+
+Cuando los datos muestran una caída en lugar de una mejora, el siguiente paso es [diagnosticar la pérdida de tráfico orgánico](/mi-web-pierde-trafico-organico). Allí aplicamos este método a páginas, consultas, impresiones, CTR y posiciones para encontrar la causa antes de modificar la web.

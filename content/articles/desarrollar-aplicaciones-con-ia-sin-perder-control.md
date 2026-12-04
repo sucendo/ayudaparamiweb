@@ -1,11 +1,11 @@
 ---
 title: "Cómo desarrollar aplicaciones con inteligencia artificial sin perder el control del código"
-description: "Aprende a desarrollar aplicaciones con IA usando Git, cambios pequeños, pruebas, revisión de código y despliegues seguros sin perder el control del proyecto."
+description: "Cómo desarrollar aplicaciones con IA sin perder el control del código: Git, pruebas, revisión, despliegues seguros y ejemplos de prompts para programar."
 excerpt: "Crear un prototipo con IA es cada vez más sencillo. Convertirlo en una aplicación mantenible exige controlar qué cambia, cómo se prueba y cómo recuperar una versión que funcionaba."
 author: "Sucender"
 canonical: "/desarrollar-aplicaciones-con-ia-sin-perder-control"
 category: "articulos"
-tags: ["Inteligencia artificial", "Programación", "Desarrollo web", "Git", "GitHub"]
+tags: ["IA", "Programación", "Desarrollo web", "Git", "GitHub", "Productividad"]
 publishedDate: "2026-10-21"
 featuredImage: "/img/articulo/desarrollar-aplicaciones-con-ia-sin-perder-control-featured.svg"
 heroClass: "bg-blue"
@@ -33,13 +33,18 @@ Cada nueva función parece razonable por separado. Sin embargo, la aplicación p
 
 El prototipo nos ha permitido descubrir qué queremos construir. No necesariamente nos ha dado una arquitectura adecuada para seguir haciéndolo.
 
-| Prototipo | Aplicación mantenible |
-| --- | --- |
-| Demuestra que una idea funciona | Conserva su comportamiento al evolucionar |
-| Prioriza velocidad de experimentación | Equilibra velocidad, estabilidad y coste |
-| Puede depender de datos de ejemplo | Gestiona datos reales, errores y permisos |
-| Se prueba principalmente a mano | Combina pruebas automáticas y manuales |
-| Admite soluciones provisionales | Identifica y controla la deuda técnica |
+<table>
+<thead>
+<tr><th scope="col">Prototipo</th><th scope="col">Aplicación mantenible</th></tr>
+</thead>
+<tbody>
+<tr><td>Demuestra que una idea funciona</td><td>Conserva su comportamiento al evolucionar</td></tr>
+<tr><td>Prioriza velocidad de experimentación</td><td>Equilibra velocidad, estabilidad y coste</td></tr>
+<tr><td>Puede depender de datos de ejemplo</td><td>Gestiona datos reales, errores y permisos</td></tr>
+<tr><td>Se prueba principalmente a mano</td><td>Combina pruebas automáticas y manuales</td></tr>
+<tr><td>Admite soluciones provisionales</td><td>Identifica y controla la deuda técnica</td></tr>
+</tbody>
+</table>
 
 No hace falta diseñar toda la arquitectura antes de escribir la primera línea. Sí conviene reconocer cuándo ha terminado la fase de experimentar y ha comenzado la de mantener.
 
@@ -136,13 +141,18 @@ Primero hay que medir.
 
 En una web convencional podemos revisar tiempos de respuesta, tamaño de recursos y trabajo del hilo principal. En una aplicación interactiva también puede interesarnos medir latencia de las acciones, fotogramas por segundo, uso de memoria o tiempo de carga de una partida o documento.
 
-| Problema observado | Qué medir antes de modificar |
-| --- | --- |
-| Inicio lento | Tiempo de carga, recursos y peticiones |
-| Interacción poco fluida | Tiempo de ejecución y trabajo de renderizado |
-| Empeora con el uso | Memoria, eventos y tareas pendientes |
-| Guardado lento | Tamaño de los datos y tiempo de serialización |
-| Falla en móvil | Memoria, pantalla, entrada táctil y rendimiento en dispositivos reales |
+<table>
+<thead>
+<tr><th scope="col">Problema observado</th><th scope="col">Qué medir antes de modificar</th></tr>
+</thead>
+<tbody>
+<tr><td>Inicio lento</td><td>Tiempo de carga, recursos y peticiones</td></tr>
+<tr><td>Interacción poco fluida</td><td>Tiempo de ejecución y trabajo de renderizado</td></tr>
+<tr><td>Empeora con el uso</td><td>Memoria, eventos y tareas pendientes</td></tr>
+<tr><td>Guardado lento</td><td>Tamaño de los datos y tiempo de serialización</td></tr>
+<tr><td>Falla en móvil</td><td>Memoria, pantalla, entrada táctil y rendimiento en dispositivos reales</td></tr>
+</tbody>
+</table>
 
 Mide con el mismo escenario y unas condiciones comparables antes y después del cambio. Una mejora aislada puede empeorar otra métrica.
 
@@ -188,17 +198,128 @@ La [checklist de lanzamiento web](/checklist-lanzamiento-web-2026) amplía las c
 
 No necesitamos montar una infraestructura compleja para cada aplicación pequeña. Podemos comenzar con una disciplina sencilla y ampliarla conforme aumenten los riesgos.
 
-| Fase | Resultado esperado |
-| --- | --- |
-| Diagnóstico | Problema reproducible y estado de partida |
-| Encargo | Objetivo, alcance y criterios de aceptación |
-| Implementación | Cambios acotados en una rama |
-| Revisión | Diff comprendido y riesgos identificados |
-| Validación | Pruebas y compilación comprobadas |
-| Publicación | Versión identificable y verificación real |
-| Seguimiento | Errores observados y próxima decisión |
+<table>
+<thead>
+<tr><th scope="col">Fase</th><th scope="col">Resultado esperado</th></tr>
+</thead>
+<tbody>
+<tr><td>Diagnóstico</td><td>Problema reproducible y estado de partida</td></tr>
+<tr><td>Encargo</td><td>Objetivo, alcance y criterios de aceptación</td></tr>
+<tr><td>Implementación</td><td>Cambios acotados en una rama</td></tr>
+<tr><td>Revisión</td><td>Diff comprendido y riesgos identificados</td></tr>
+<tr><td>Validación</td><td>Pruebas y compilación comprobadas</td></tr>
+<tr><td>Publicación</td><td>Versión identificable y verificación real</td></tr>
+<tr><td>Seguimiento</td><td>Errores observados y próxima decisión</td></tr>
+</tbody>
+</table>
 
 Si una comprobación falla, no tiene sentido continuar añadiendo funcionalidades como si nada hubiera ocurrido. Primero hay que recuperar una base estable o dejar el cambio experimental separado.
+
+
+## Ejemplos de prompts para desarrollar aplicaciones con IA
+
+Los siguientes ejemplos están pensados para un asistente con acceso al repositorio y a un entorno de desarrollo. Puedes copiar el texto y adaptar los nombres, versiones, comandos y requisitos a tu proyecto. Si la herramienta no tiene acceso a los archivos o no puede ejecutar pruebas, facilita el contexto necesario y pide que distinga lo comprobado de lo pendiente.
+
+### 1. Auditar un proyecto antes de modificarlo
+
+Cuando retomamos un repositorio o heredamos una aplicación, necesitamos entender la situación antes de empezar a cambiar archivos.
+
+```text
+Analiza el repositorio de mi aplicación. No modifiques archivos todavía.
+Identifica su arquitectura, tecnologías, puntos de entrada, dependencias, almacenamiento y comandos de pruebas y compilación.
+Localiza código duplicado, errores reproducibles y posibles riesgos de seguridad o rendimiento. Distingue los problemas confirmados de las hipótesis.
+Entrega un diagnóstico priorizado por impacto y riesgo, con los archivos implicados y una propuesta de mejoras pequeñas y verificables.
+Indica qué no has podido comprobar y espera mi aprobación antes de modificar el proyecto.
+```
+
+### 2. Implementar una funcionalidad sin romper las existentes
+
+Por ejemplo, para añadir la exportación de tareas de una aplicación que ya utiliza datos reales.
+
+```text
+Trabaja desde la última versión estable y crea una rama para esta funcionalidad.
+Añade una opción para exportar las tareas a JSON, incluidos sus identificadores y estados.
+No cambies el formato de almacenamiento, el diseño general, las dependencias ni el comportamiento de edición y eliminación.
+Comprueba que se puede exportar una lista vacía y una lista con tareas pendientes y completadas sin alterar los datos originales.
+Añade pruebas, ejecuta las existentes y revisa el diff. Resume los archivos modificados, las comprobaciones realizadas y las limitaciones. No fusiones ni publiques todavía.
+```
+
+### 3. Corregir un error y evitar que reaparezca
+
+Es especialmente útil cuando un problema ha aparecido después de una actualización.
+
+```text
+En la versión actual, al aplicar un filtro por estado y recargar la página, desaparecen algunas tareas guardadas.
+Reproduce el problema con datos de prueba. Compara el comportamiento con la última versión estable, si está disponible.
+Identifica la causa raíz y escribe una prueba de regresión que falle antes de la corrección.
+Aplica el cambio mínimo necesario. Comprueba que las tareas se conservan al filtrar, recargar y eliminar el filtro.
+Ejecuta la prueba nueva y las pruebas existentes. No ocultes el error ni elimines pruebas para conseguir que pasen. Informa de los resultados reales.
+```
+
+### 4. Mejorar el rendimiento con mediciones
+
+Un encargo de optimización debería indicar qué comportamiento hay que medir y conservar.
+
+```text
+La lista de tareas pierde fluidez cuando contiene miles de elementos.
+Antes de cambiar código, reproduce el problema con 100, 1000 y 10000 tareas ficticias. Mide los tiempos de carga y filtrado y, si el entorno lo permite, el uso de memoria.
+Identifica los cuellos de botella y propone una mejora acotada. Mantén el resultado de los filtros, el orden y la accesibilidad de la interfaz.
+Repite las mediciones en las mismas condiciones tras implementar el cambio. Presenta una tabla antes y después, con el entorno utilizado y las limitaciones.
+Si no puedes medir algo, indícalo expresamente; no inventes resultados.
+```
+
+### 5. Revisar una pull request antes de fusionarla
+
+Pide una revisión crítica, no una confirmación de que el código parece correcto.
+
+```text
+Revisa las diferencias de esta rama respecto a main sin modificar archivos.
+Comprueba si se cumple el objetivo de la tarea, si hay cambios fuera de alcance y si existen regresiones, fallos de seguridad, problemas de rendimiento o pérdida de compatibilidad.
+Revisa especialmente el almacenamiento, los permisos, las dependencias y las pruebas.
+Presenta los hallazgos por gravedad, con archivo, línea, explicación y forma de reproducirlos cuando sea posible. Separa hechos de hipótesis.
+Indica qué comprobaciones has ejecutado y cuáles faltan. No apruebes la fusión si hay fallos bloqueantes.
+```
+
+### 6. Preparar una versión para publicar
+
+Este prompt separa el hecho de que el código compile de que una versión sea apta para producción.
+
+```text
+Prepara la publicación de la rama aprobada. Identifica el commit exacto y verifica que la rama principal no tenga cambios inesperados.
+Ejecuta las pruebas, las validaciones y la compilación previstas por el proyecto. Comprueba la compatibilidad con datos guardados de versiones anteriores utilizando copias de prueba.
+Prepara un resumen de cambios, la identificación de versión y un procedimiento de recuperación del código y de los datos.
+Si falla una comprobación, detén el proceso y explica el motivo. Si todas pasan, informa de que la versión está preparada, pero no publiques hasta recibir autorización.
+Tras un despliegue autorizado, comprueba la URL pública, la versión y los recorridos críticos. Distingue la compilación correcta del despliegue realmente verificado.
+```
+
+### 7. Retomar el proyecto en una conversación nueva
+
+No es necesario confiar en que un asistente recuerde toda la conversación anterior.
+
+```text
+Lee el README, las instrucciones del repositorio, el registro de versiones y las pruebas.
+Identifica la rama actual, la última versión estable y los cambios pendientes. Contrasta esta información con el historial de Git.
+Resume el estado del proyecto, las decisiones que deben respetarse, los errores conocidos y las próximas tareas.
+No des por implementada una funcionalidad solo porque aparezca en la documentación: verifica el código y señala las discrepancias.
+Propón el siguiente cambio pequeño con criterios de aceptación. No modifiques el proyecto hasta que se concrete la tarea.
+```
+
+### Plantilla reutilizable para cualquier tarea
+
+No hace falta escribir un prompt enorme cada vez. Esta estructura sirve como punto de partida y ayuda a mantener una conversación técnica centrada en resultados.
+
+```text
+Contexto: [proyecto, rama, versión y problema observado]
+Objetivo: [resultado concreto que quiero conseguir]
+Alcance: [módulos o funcionalidades que se pueden modificar]
+Restricciones: [qué debe seguir funcionando y qué no se debe cambiar]
+Criterios de aceptación: [cómo saber que la tarea está resuelta]
+Validación: [pruebas, compilación y comprobaciones manuales]
+Entrega: [diff, resultados, riesgos y pasos pendientes]
+Permisos: [si puede editar, fusionar o desplegar]
+```
+
+No pegues secretos ni datos reales de clientes en los ejemplos. Adapta los permisos al riesgo de la operación. El prompt ayuda a delimitar la tarea, pero el resultado debe contrastarse con el repositorio, las pruebas y el entorno de ejecución.
 
 ## La IA puede acelerar el desarrollo sin sustituir el criterio
 

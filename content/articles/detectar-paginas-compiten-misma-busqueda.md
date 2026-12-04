@@ -375,3 +375,5 @@ Antes de crear una nueva URL, merece la pena hacerse una pregunta sencilla:
 Esa pregunta puede evitar años de contenido redundante.
 
 Si la sospecha de canibalización surge tras perder visitas, conviene [diagnosticar primero la caída de tráfico orgánico](/mi-web-pierde-trafico-organico) y comprobar si los clics se han trasladado a otra URL o si el conjunto del tema ha perdido visibilidad.
+
+Las páginas de ofertas anuales también pueden duplicar intenciones. En [Black Friday y SEO estacional](/black-friday-seo-campanas-estacionales) vemos cómo decidir entre mantener una URL permanente, separar categorías y consolidar ediciones anteriores.
